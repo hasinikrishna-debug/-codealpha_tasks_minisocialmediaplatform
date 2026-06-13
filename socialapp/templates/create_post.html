@@ -1,0 +1,33 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Post</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="/">Home</a>
+</div>
+
+<h1>Create Post</h1>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <textarea
+        name="content"
+        rows="5"
+        placeholder="What's on your mind?"
+        required></textarea>
+
+    <button class="btn" type="submit">
+        Post
+    </button>
+
+</form>
+
+</body>
+</html> 

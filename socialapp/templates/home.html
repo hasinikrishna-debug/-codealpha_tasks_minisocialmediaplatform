@@ -1,0 +1,76 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Social Media</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="/">Home</a>
+    <a href="/register/">Register</a>
+    <a href="/login/">Login</a>
+    <a href="/logout/">Logout</a>
+    <a href="/create-post/">Create Post</a>
+</div>
+
+<div class="container">
+
+<h1>Social Media Feed</h1>
+
+{% for post in posts %}
+
+<div class="post-card">
+
+    <div class="post-user">
+        <a href="/profile/{{ post.user.id }}/">
+            {{ post.user.username }}
+        </a>
+    </div>
+
+    <div class="post-content">
+        {{ post.content }}
+    </div>
+
+    <a class="btn" href="/like/{{ post.id }}/">
+        Like
+    </a>
+
+    <p>
+        <strong>Likes:</strong>
+        {{ post.like_set.count }}
+    </p>
+
+    <a class="btn" href="/comment/{{ post.id }}/">
+        Add Comment
+    </a>
+
+    <h4>Comments</h4>
+
+    {% for comment in post.comment_set.all %}
+        <div class="comment-box">
+            <b>{{ comment.user.username }}</b>:
+            {{ comment.text }}
+        </div>
+    {% empty %}
+        <p>No comments yet.</p>
+    {% endfor %}
+
+    <br>
+
+    <small>{{ post.created_at }}</small>
+
+</div>
+
+{% empty %}
+
+<h3>No posts available</h3>
+
+{% endfor %}
+
+</div>
+
+</body>
+</html> 

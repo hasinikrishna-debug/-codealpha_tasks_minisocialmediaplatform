@@ -1,0 +1,80 @@
+ body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background: #1877f2;
+    padding: 15px;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.container {
+    width: 70%;
+    margin: 20px auto;
+}
+
+.post-card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.post-user {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.post-content {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.btn {
+    background: #1877f2;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.comment-box {
+    background: #f7f7f7;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    width: 400px;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    text-align: center;
+}

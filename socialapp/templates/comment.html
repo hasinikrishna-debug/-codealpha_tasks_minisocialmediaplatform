@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Comment</title>
+</head>
+<body>
+
+<h1>Add Comment</h1>
+
+<p>{{ post.content }}</p>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <textarea name="text"
+              rows="4"
+              cols="40"></textarea>
+
+    <br><br>
+
+    <button type="submit">
+        Comment
+    </button>
+
+</form>
+
+</body>
+</html>
